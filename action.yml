@@ -72,7 +72,7 @@ runs:
     - name: Install cargo-semver-checks
       uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
       with:
-        tool: cargo-semver-checks@0.51
+        tool: cargo-semver-checks@0.52
     - name: Install cargo-binstall
       uses: cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536 # v1.29.0
       env:
